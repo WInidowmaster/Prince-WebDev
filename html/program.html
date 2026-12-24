@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore practical learning programs designed to build real-world skills.">
+    <title>Programs | Skill Academy</title>
+    <style>
+        :root {
+            --navy: #102a43;
+            --blue: #2563eb;
+            --sky: #eaf2ff;
+            --orange: #f59e0b;
+            --white: #ffffff;
+            --text: #334e68;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--text);
+            background: #f7faff;
+            line-height: 1.6;
+        }
+
+        header {
+            background: var(--white);
+            border-bottom: 1px solid #d9e2ec;
+        }
+
+        nav {
+            max-width: 1100px;
+            margin: auto;
+            min-height: 72px;
+            padding: 12px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .brand {
+            color: var(--navy);
+            font-size: 1.35rem;
+            font-weight: 800;
+            text-decoration: none;
+        }
+
+        .brand span {
+            color: var(--blue);
+        }
+
+        nav ul {
+            display: flex;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            gap: 8px;
+        }
+
+        nav a {
+            color: var(--navy);
+            text-decoration: none;
+            font-weight: 700;
+            padding: 8px 12px;
+            border-radius: 6px;
+        }
+
+        nav a:hover,
+        nav a:focus {
+            color: var(--blue);
+            background: var(--sky);
+        }
+
+        nav a.active {
+            color: var(--white);
+            background: var(--blue);
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 64px 24px;
+        }
+
+        .hero {
+            max-width: 760px;
+            margin-bottom: 48px;
+        }
+
+        .eyebrow {
+            margin: 0 0 8px;
+            color: var(--blue);
+            font-weight: 800;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 0 0 16px;
+            color: var(--navy);
+            font-size: clamp(2.4rem, 7vw, 4.5rem);
+            line-height: 1.05;
+        }
+
+        .hero p {
+            max-width: 620px;
+            margin: 0;
+            font-size: 1.12rem;
+        }
+
+        .program-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        article {
+            padding: 28px;
+            background: var(--white);
+            border: 1px solid #d9e2ec;
+            border-radius: 14px;
+            box-shadow: 0 10px 28px rgba(16, 42, 67, 0.07);
+        }
+
+        .number {
+            display: inline-grid;
+            width: 44px;
+            height: 44px;
+            place-items: center;
+            margin-bottom: 18px;
+            color: var(--white);
+            background: var(--blue);
+            border-radius: 50%;
+            font-weight: 800;
+        }
+
+        h2 {
+            margin: 0 0 10px;
+            color: var(--navy);
+            font-size: 1.35rem;
+        }
+
+        article p {
+            margin: 0 0 20px;
+        }
+
+        article a {
+            color: var(--blue);
+            font-weight: 800;
+            text-decoration: none;
+        }
+
+        article a:hover,
+        article a:focus {
+            text-decoration: underline;
+        }
+
+        footer {
+            padding: 24px;
+            color: var(--navy);
+            text-align: center;
+            border-top: 1px solid #d9e2ec;
+            background: var(--white);
+        }
+
+        @media (max-width: 760px) {
+            nav {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            nav ul {
+                width: 100%;
+                flex-wrap: wrap;
+            }
+
+            main {
+                padding-top: 48px;
+            }
+
+            .program-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav aria-label="Main navigation">
+            <a class="brand" href="home.html">Skill<span>Academy</span></a>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a class="active" href="program.html" aria-current="page">Programs</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="page-title">
+            <p class="eyebrow">Learning paths</p>
+            <h1 id="page-title">Build skills that work in the real world.</h1>
+            <p>Choose a focused program, learn through hands-on projects, and develop the confidence to apply what you have learned.</p>
+        </section>
+
+        <section class="program-grid" aria-label="Available programs">
+            <article>
+                <span class="number" aria-hidden="true">01</span>
+                <h2>Web Development</h2>
+                <p>Learn HTML, CSS, and the foundations needed to create clear, accessible, and responsive websites.</p>
+                <a href="contact.html">Explore the program &rarr;</a>
+            </article>
+
+            <article>
+                <span class="number" aria-hidden="true">02</span>
+                <h2>Digital Design</h2>
+                <p>Turn ideas into effective layouts using visual hierarchy, typography, color, and user-focused design.</p>
+                <a href="contact.html">Explore the program &rarr;</a>
+            </article>
+
+            <article>
+                <span class="number" aria-hidden="true">03</span>
+                <h2>Career Essentials</h2>
+                <p>Strengthen communication, teamwork, and professional habits that support your next career step.</p>
+                <a href="contact.html">Explore the program &rarr;</a>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <small>&copy; 2026 Skill Academy. Learn. Practice. Grow.</small>
+    </footer>
+</body>
+</html>
